@@ -1,0 +1,95 @@
+body{
+    background-color: #272B30;
+}
+.color{
+    background-color: #272B30;
+
+}
+.wrap{
+    
+    height: 15%;
+}
+.navbar{
+    background-color: #3A497B !important;
+    width: 80%;
+    margin: auto;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+.logo{
+    width: 20%;
+  
+}
+.nav-link{
+    color: white !important;
+    transition:all 0.5s;
+}
+.nav-link:hover{
+    color: #0394C7 !important;
+
+}
+.data{
+    background-color: #272B30;
+    border: solid black 2px ;
+    border-radius: 5px;
+    scale: 1;
+    transition: all 0.5s;
+
+}
+.bg{
+    background-color:rgb(35, 35, 35) ;
+    border-radius:5px ;
+}
+.layer{
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.557);
+    opacity: 1;
+    transition: all 1s;
+}
+.data:hover .layer{
+   opacity: 0;
+}
+.data:hover{
+    scale:1.09 ;
+}
+#can{
+    position: absolute;
+    inset: 0;
+    background-color: #272B30;
+    
+}
+/*////////////////////////////////////*/
+.loader {
+    width: 48px;
+    height: 48px;
+    border: 5px solid #FFF;
+    border-bottom-color: #FF3D00;
+    border-radius: 50%;
+    display: inline-block;
+    box-sizing: border-box;
+    animation: rotation 1s linear infinite;
+    }
+
+    @keyframes rotation {
+    0% {
+        transform: rotate(0deg);
+    }
+    100% {
+        transform: rotate(360deg);
+    }
+    } 
+    .navbar-nav .nav-link.active{
+        color: #0394C7 !important;
+    }
+    
+    
+    @media screen and (max-width:750px){
+        .media{
+            display: flex;
+            flex-flow: column;
+        }
+        .imdd{
+            width: 100%;
+        }
+    }
